@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "storage": "local",
+  "branchPerEpic": true,
+  "autoMergeEpic": false,
+  "skills": "plugin",
+  "install": "full",
+  "target": "claude",
+  "alsoTargets": [],
+  "validation": {
+    "commands": [
+      "go vet ./...",
+      "go test ./..."
+    ],
+    "quality": []
+  }
+}
